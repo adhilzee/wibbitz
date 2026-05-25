@@ -1,0 +1,1135 @@
+* {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	vertical-align: baseline;
+	background: transparent;
+	font-weight: normal;
+	text-decoration: none;
+	outline: none;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+}
+ol, ul {
+	list-style: none;
+}
+del {
+	text-decoration: line-through;
+}
+body {
+	font-family: "GT-Eesti", Arial, Helvetica, sans-serif;
+	font-size: 17px;
+	color: #000;
+	overflow-x: hidden;
+	min-width: 320px;
+	font-weight: 500;
+}
+input,textarea,select{
+	font-family: "GT-Eesti", Arial, Helvetica, sans-serif;
+	font-weight: 500;
+}
+
+a{
+	color: #000;
+}
+.thumb{
+	display: block;
+}
+.thumb img{
+	display: block;
+	width:100%;
+}
+p{
+	line-height:1.6em;
+	font-size: 16px;
+	font-family: "GT-Eesti", Arial;
+	font-weight: 500;
+	color: #000;
+}
+.hidden{
+	display:none;
+}
+br.clear {
+	clear: both;
+	line-height: 0;
+}
+.wrapper {
+	width: 90%;
+	margin: 0 auto;
+	max-width:1200px;
+}
+.flex-wrapper {
+	display: flex;
+	justify-content: space-between;
+}
+@font-face {
+    font-family: 'GT-Eesti';
+    src: url("../fonts/GT-Eesti-Pro-Text-Light.woff2") format("woff2");
+    src: url("../fonts/GT-Eesti-Pro-Text-Light.woff") format("woff"), url("../fonts/GT-Eesti-Pro-Text-Light.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal
+}
+
+@font-face {
+    font-family: 'GT-Eesti';
+    src: url("../fonts/GT-Eesti-Pro-Text-Regular.woff2") format("woff2");
+    src: url("../fonts/GT-Eesti-Pro-Text-Regular.woff") format("woff"), url("../fonts/GT-Eesti-Pro-Text-Regular.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal
+}
+
+@font-face {
+    font-family: 'GT-Eesti';
+    src: url("../fonts/GT-Eesti-Pro-Text-Medium.woff2") format("woff2");
+    src: url("../fonts/GT-Eesti-Pro-Text-Medium.woff") format("woff"), url("../fonts/GT-Eesti-Pro-Text-Medium.ttf") format("truetype");
+    font-weight: 600;
+    font-style: normal
+}
+
+@font-face {
+    font-family: 'GT-Eesti';
+    src: url("../fonts/GT-Eesti-Pro-Text-Bold.woff2") format("woff2");
+    src: url("../fonts/GT-Eesti-Pro-Text-Bold.woff") format("woff"), url("../fonts/GT-Eesti-Pro-Text-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal
+}
+::placeholder {
+  color: #9B9B9B;
+  opacity: 1;
+}
+
+:-ms-input-placeholder {
+  color: #9B9B9B;
+}
+
+::-ms-input-placeholder {
+  color: #9B9B9B;
+}
+
+header {
+	height: 100px;
+	padding: 30px 0;
+}
+header section.wrapper {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+header h1.left {
+	width: 150px;
+}
+header h1.left a {
+	display: block;
+}
+header h1.left a img {
+	display: block;
+	width: 100%;
+}
+header nav.middle {
+
+}
+header nav.middle ul {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;	
+}
+header nav.middle ul li {
+	margin-right: 30px;
+}
+header nav.middle ul li:last-child {
+	margin-right: 0;
+}
+header nav.middle ul li a {
+	font-size: 16px;
+	font-weight: 500;
+}
+header nav.right {
+	
+}
+header nav.right ul {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+header nav.right ul li {
+	margin-right: 30px;
+}
+header nav.right ul li:last-child {
+	margin-right: 0;
+}
+header nav.right ul li a {
+	font-size: 16px;
+	font-weight: 500;
+}
+header nav.right ul li a.button {
+	padding: 8px 15px;
+	border-radius: 8px;
+	border: 1px solid #FFE4DA;
+	background: #FFE4DA;
+	color: #FF794B;
+	font-weight: 600;
+}
+#spotlight {
+	background: url(../images/home-hero.svg) no-repeat;
+	background-position: 80%;
+	background-size: 700px 700px;
+
+}
+#spotlight section.content {
+	padding: 60px 0 40px 0;
+	width: 60%;
+}
+#spotlight section.content h1 {
+	font-size: 56px;
+	font-weight: 700;
+	margin-bottom: 24px;
+	width: 70%;
+}
+#spotlight section.content p {
+	font-size: 18px;
+	font-weight: 600;
+	margin-bottom: 30px;
+	width: 55%;
+}
+#spotlight section.content form {
+	
+}
+#spotlight section.content input[type="email"] {
+	padding: 15px 70px 15px 15px;
+	border: 2px solid #000;
+	border-radius: 8px;
+}
+#spotlight section.content input[type="submit"] {
+	padding: 15px 20px;
+	border: 1px solid #0056FB;
+	background: #0056FB;
+	border-radius: 8px;
+	margin-left: -20px;
+	color: #fff;
+}
+#creatos {
+	padding: 60px 0;
+}
+#creatos h6 {
+	text-align: center;
+	font-size: 14px;
+	font-weight: 600;
+	margin-bottom: 30px;
+}
+#creatos ul {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}	
+#creatos ul li {
+	
+}	
+#creatos ul li a {
+	display: block;
+}
+#creatos ul li a img {
+	display: block;
+}
+#content {
+	padding: 60px 0;
+	width: 100%;
+}
+#content section.feature {
+	padding: 60px;
+	width: 100%;
+}
+#content section.feature section.wrapper {
+	display: flex;
+	justify-content: space-between;
+}
+#content section.feature.bg {
+	background: #f8f8f8;
+	width: 100%;
+}	
+#content section.feature div.left {
+	width: 50%;
+	margin-right: 100px;
+}
+#content section.feature div.left img {
+	width: 550px;
+	display: block;
+}
+#content section.feature div.right {
+	width: 50%;
+}
+#content section.feature div.right div.top {
+
+}
+#content section.feature div.right div.top span.icon {
+
+}
+#content section.feature div.right div.top span.icon img.edit {
+	display: block;
+	height: 55px;
+	background: #FF794B;
+	border: 1px solid #FF794B;
+	border-radius: 43%;
+	padding: 15px;
+	margin-bottom: 24px;
+}
+#content section.feature div.right div.top span.icon img.flash {
+	display: block;
+	height: 55px;
+	background: #FFC62E;
+	border: 1px solid #FFC62E;
+	border-radius: 43%;
+	padding: 15px;
+	margin-bottom: 24px;
+}
+#content section.feature div.right div.top span.icon img.film {
+	display: block;
+	height: 55px;
+	background: #3DD278;
+	border: 1px solid #3DD278;
+	border-radius: 43%;
+	padding: 15px;
+	margin-bottom: 24px;
+}
+#content section.feature div.right div.top h3 {
+	width: 60%;
+	font-size: 34px;
+	font-weight: 700;
+	margin-bottom: 24px;
+}
+#content section.feature div.right div.top p {
+	font-size: 18px;
+	font-weight: 600;
+	width: 65%;
+	margin-bottom: 18px;
+}
+#content section.feature div.right div.top a.button {
+	background: #0054fb;
+	color: #fff;
+	border: 1px solid #0054FB;
+	border-radius: 8px;
+	padding: 10px 15px;
+	font-size: 12px;
+	font-weight: 600;
+	margin-bottom: 40px;
+	display: inline-block;
+}
+#content section.feature div.right div.top hr.line{
+	border-bottom: 1px solid #000;
+	margin-right: 73%;
+	margin-bottom: 30px;
+}
+#content section.feature div.right div.review {
+	
+}
+#content section.feature div.right div.review blockquote {
+	font-size: 16px;
+	font-weight: 500;
+	font-style: italic;
+	color: #A9A9A9;
+	width: 65%;
+	margin-bottom: 18px;
+}
+#content section.feature div.right div.review span {
+	
+}
+#content section.feature div.right div.review span h6 {
+	font-size: 16px;
+	font-weight: 700;
+	color: #828282;
+	display: inline-block;
+}
+#content section.feature div.right div.review span small {
+	font-size: 16px;
+	color: #A9A9A9;
+	margin-bottom: 30px;
+	display: inline-block;
+}
+#content section.feature div.right div.review img {
+	display: block;
+}
+#reviews {
+	padding: 60px 40px;
+}
+#reviews section.wrapper {
+	
+}
+#reviews section.top {
+	width: 30%;
+}
+#reviews section.top h3 {
+	font-size: 34px;
+	font-weight: 700;
+	margin-bottom: 60px;
+}
+#reviews section.bottom {
+	
+}
+#reviews section.bottom ul {
+	display: flex;
+	justify-content: flex-start;
+}
+#reviews section.bottom ul li {
+	width: 30%;
+	margin-right: 20px;
+}
+#reviews section.bottom ul li img.review {
+	display: block;
+	width: 100%;
+	border-radius: 4px;
+}
+#reviews section.bottom ul li div.top {
+	
+}
+#reviews section.bottom ul li div.top span.play {
+	
+}
+#reviews section.bottom ul li div.top span.play img.icon {
+	background: #fff;
+	border-radius: 50%;
+	padding: 20px;
+	position: relative;
+	bottom: 290px;
+	left: 295px;
+	display: block;
+}
+#reviews section.bottom ul li div.logo {
+	width: 120px;
+	background: #fff;
+	border-radius: 5px;
+	width: 120px;
+	padding: 10px;
+	position: relative;
+	bottom: 116px;
+	left: 10px;
+}
+#reviews section.bottom ul li div.logo img.lg {
+	display: block;
+}
+#reviews section.bottom ul li div.logo img.lg.h {
+	width: 84px;
+	position: relative;
+	left: 7px;
+}
+#reviews section.bottom ul li div.logo img.lg.n {
+	position: relative;
+	left: 30px;
+}
+#reviews section.bottom ul li div.logo img.lg.w {
+	width: 100%;
+	padding: 6px;
+}
+#reviews section.bottom ul li h4 {
+	font-size: 16px;
+	font-weight: 600;
+	position: relative;
+	bottom: 90px;
+	width: 77%;
+}
+#about {
+	padding: 60px 40px 80px;
+}
+#about section.wrapper {
+
+}
+#about ul {
+	display: flex;
+	justify-content: space-around;
+}
+#about ul li {
+	width: 45%;
+}
+#about ul li img.pic {
+	border-radius: 5px;
+}
+#about ul li div.top {
+
+}
+#about ul li div.top div.logo {
+
+}
+#about ul li div.top div.logo img.lg {
+	background: #fff;
+	width: 90px;
+	border-radius: 5px;
+	padding: 10px;
+	position: relative;
+	bottom: 70px;
+	left: 10px;
+}
+#about ul li div.top div.logo img.lg.h {
+	height: 50px;
+}
+#about ul li div.top div.logo img.lg.b {
+	height: 50px;
+}
+#about ul li div.bottom {
+	width: 80%;
+	position: relative;
+	bottom: 40px;
+}
+#about ul li div.bottom blockquote {
+	font-size: 18px;
+	font-weight: 700;
+	margin-bottom: 18px;
+}
+#about ul li div.bottom h6 {
+	font-size: 12px;
+	font-weight: 700;
+	margin-bottom: 1px;
+}
+#about ul li div.bottom span {
+	display: block;
+	font-size: 12px;
+	font-weight: 500;
+	color: #A9A9A9;
+}
+#about ul li div.bottom small {
+	font-size: 12px;
+	font-weight: 700;
+}
+#feature {
+	padding: 120px;
+	background: #f8f8f8;
+	text-align: center;
+}
+#feature section.top {
+	width: 45%;
+	margin: 0 auto;
+}
+#feature section.top h3 {
+	font-size: 42px;
+	font-weight: 700;
+	margin-bottom: 40px;
+}
+#feature section.content {
+	padding: 100px;
+	margin-bottom: 40px;
+}
+#feature section.content hr.line.r {
+	border-bottom: 1px dashed #000;
+	transform: rotate(90deg);
+	position: relative;
+	top: 420px;
+	left: 180px;
+}
+#feature section.content hr.line.l {
+	border-bottom: 1px dashed #000;
+	transform: rotate(90deg);
+	position: relative;
+	top: 420px;
+	left: -180px;
+}
+#feature section.content ul {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+#feature section.content ul li {
+	width: 25%;
+	margin-right: 60px;
+	margin-bottom: 200px;
+}
+#feature section.content ul li:last-child {
+	margin-right: 0;
+}
+#feature section.content ul li:nth-child(3) {
+	margin-right: 0;
+}
+#feature section.content ul li:nth-child(4) {
+	margin-bottom: 0;
+}
+#feature section.content ul li:nth-child(5) {
+	margin-bottom: 0;
+}
+#feature section.content ul li:nth-child(6) {
+	margin-bottom: 0;
+}
+#feature section.content ul li img.m {
+	width: 100%;
+}
+#feature section.content ul li h3 {
+	font-size: 24px;
+	font-weight: 700;
+	margin-bottom: 12px;
+}
+#feature section.content ul li p {
+	font-size: 16px;
+	font-weight: 600;
+}
+#feature section.bottom {
+	background: #d0dfff;
+	width: 650px;
+	height: 140px;
+	margin: 0 auto;
+	border-radius: 6px;
+}
+#feature section.bottom section.content {
+	position: relative;
+	top: -120px;
+	width: 100%;
+}
+#feature section.bottom section.content span.icon {
+
+}
+#feature section.bottom section.content span.icon img.ic {
+	background: #fff;
+	border-radius: 50%;
+	padding: 20px;
+	position: relative;
+	top: -10px;
+	left: -250px;
+}
+#feature section.bottom section.content div.element {
+	display: flex;
+	justify-content: space-between;
+}
+#feature section.bottom section.content div.element p {
+	font-size: 18px;
+	font-weight: 600;
+	width: 70%;
+	position: relative;
+	left: -50px;
+	text-align: left;
+}
+#feature section.bottom section.content div.element a.button {
+	display: block;
+	font-size: 16px;
+	font-weight: 600;
+	color: #fff;
+	background: #0056fb;
+	padding: 20px 24px;
+	border-radius: 13px;
+	border: 1px solid #0056fb;
+	position: relative;
+	right: -40px;
+}
+#products {
+	padding: 60px;
+}
+#products section.wrapper {
+	text-align: center;
+}
+#products section.wrapper h1 {
+	font-size: 34px;
+	font-weight: 700;
+	width: 35%;
+	margin: 0 auto;
+	margin-bottom: 60px;
+}
+#products section.wrapper ul {
+	display: flex;
+	justify-content: space-between;
+}
+#products section.wrapper ul li {
+	width: 28%;
+	margin-right: 20px;
+	padding: 40px;
+	border-radius: 5px;
+	height: 570px;
+}
+#products section.wrapper ul li.one {
+	background: #d0dfff;
+}
+#products section.wrapper ul li.two {
+	background: #fef4d7;
+}
+#products section.wrapper ul li.three {
+	background: #ffe4da;
+}
+#products section.wrapper ul li:last-child {
+	margin-right: 0;
+}
+#products section.wrapper ul li div.logo {
+
+}
+#products section.wrapper ul li div.logo img.lg {
+	background: #fff;
+	border-radius: 35%;
+	padding: 15px ;
+	height: 60px;
+	margin-bottom: 20px;
+}
+#products section.wrapper ul li div.logo img.lg.w {
+	width: 62px;
+	height: 58px;
+	padding: 15px;
+}
+#products section.wrapper ul li h1 {
+	font-size: 24px;
+	font-weight: 700;
+	margin-bottom: 10px;
+}
+#products section.wrapper ul li p {
+	font-size: 16px;
+	font-weight: 600;
+	width: 99%;
+	margin-bottom: 30px;
+}
+#products section.wrapper ul li a.button {
+	color: #fff;
+	border-radius: 8px;
+	padding: 10px 20px;
+	font-size: 16px;
+	font-weight: 500;
+}
+#products section.wrapper ul li a.button.s {
+	background: #0054fb;
+	border: 1px solid #0054fb;
+}
+#products section.wrapper ul li a.button.l {
+	background: #FFC62E;
+	border: 1px solid #FFC62E;
+}
+#products section.wrapper ul li a.button.w {
+	background: #FF794B;
+	border: 1px solid #FF794B;
+}
+#products section.wrapper ul li img.hero {
+	display: block;
+	position: relative;
+	top: 50px;
+	right: 20px;
+	width: 123%;
+}
+#blog {
+	padding: 120px;
+}
+#blog section.wrapper section.top {
+	margin-bottom: 60px;
+}
+#blog section.top h3 {
+	font-size: 34px;
+	font-weight: 700;
+	width: 40%;
+	margin-bottom: 60px;
+}
+#blog section.top ul {
+	display: flex;
+	justify-content: space-between;
+}
+#blog section.top ul li {
+	width: 30%;
+}
+#blog section.top ul li img {
+	display: block;
+	width: 100%;
+	margin-bottom: 24px;
+}
+#blog section.top ul li div.content {
+	
+}
+#blog section.top ul li div.content h2 {
+	font-size: 16px;
+	font-weight: 600;
+	margin-bottom: 20px;
+}
+#blog section.top ul li div.content h2 a {
+	font-size: 16px;
+	font-weight: 600;
+	color: #0054fb;	
+}
+#blog section.top ul li div.content p {
+	font-size: 18px;
+	font-weight: 700;
+	margin-bottom: 20px;
+}
+#blog section.top ul li div.content a.link {
+	font-size: 17px;
+	font-weight: 700;
+	text-decoration: underline;
+}
+#blog section.bottom {
+	text-align: center;
+}
+#blog section.bottom a.button {
+	background: #0054fb;
+	color: #fff;
+	font-size: 16px;
+	font-weight: 600;
+	padding: 18px 30px;
+	border-radius: 6px;
+	border: 1px solid #0054fb;
+}
+#contact {
+	background: #000;
+	padding: 60px;
+}
+#contact section.wrapper {
+	display: flex;
+	justify-content: space-between;
+}
+#contact div.left {
+
+}
+#contact div.left h3 {
+	font-size: 34px;
+	font-weight: 700;
+	color: #fff;
+	margin-bottom: 24px;
+	width: 30%;
+}
+#contact div.left p {
+	font-size: 16px;
+	font-weight: 500;
+	color: #ababab;
+	width: 75%;
+	margin-bottom: 40px;
+}
+#contact div.left hr.line {
+	border-bottom: 1px dotted #ababab;
+	width: 180px;
+	margin-bottom: 24px;
+}
+#contact div.left div.testimonials {
+	
+}
+#contact div.left div.testimonials h5 {
+	color: #fff;
+	font-size: 18px;
+	font-weight: 600;
+	margin-bottom: 24px;
+}
+#contact div.left div.testimonials div.content {
+	margin-bottom: 14px;
+}
+#contact div.left div.testimonials div.content blockquote {
+	color: #fff;
+	font-size: 16px;
+	font-style: italic;
+	width: 73%;
+	margin-bottom: 24px;
+	line-height: 1.5em;
+}
+#contact div.left div.testimonials div.content h6 {
+	color: #fff;
+	font-size: 14px;
+	font-weight: 700;
+}
+#contact div.left div.testimonials div.content small {
+	color: #ababab;
+	font-size: 14px;
+	font-weight: 600;
+}
+#contact div.left div.testimonials ul.people {
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;	
+}
+#contact div.left div.testimonials ul.people li.active {
+
+}
+#contact div.left div.testimonials ul.people li.active img.p.a {
+	border: 3px solid #D7663F;
+	border-radius: 50%;
+	padding: 2px;
+}
+#contact div.left div.testimonials ul.people li {
+	margin-right: 6px;
+	margin-bottom: 40px;
+}
+#contact div.left div.testimonials ul.people li img.p {
+	border-radius: 50%;
+}
+#contact div.left div.testimonials hr.line.p {
+	border-bottom: 1px dotted #ababab;
+	width: 150px;
+	margin-bottom: 24px;
+}
+#contact div.left  div.companies {
+
+}
+#contact div.left  div.companies ul {
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+}
+#contact div.left  div.companies ul li {
+	margin-right: 25px;
+}
+#contact div.left div.companies ul li img.c {
+	
+}
+#contact div.right {
+	background: #fff;
+	padding: 60px;
+	width: 800px;
+	height: 500px;
+}
+#contact div.right h4 {
+	color: #000;
+	font-size: 24px;
+	font-weight: 700;
+	margin-bottom: 14px;
+}
+#contact div.right form {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+#contact div.right form div.one_by_two {
+
+}
+#contact div.right form div.one_by_two input {
+	padding: 10px 30px 10px 20px;
+	border: 2px solid #E4E4E4;
+	border-radius: 6px;
+	margin-bottom: 15px;
+}
+#contact div.right form div.one_by_two select {
+	color: #ababab;
+	width: 200px;
+	padding: 10px 30px 10px 15px;
+	border: 2px solid #E4E4E4;	
+	margin-bottom: 15px;
+}
+#contact div.right form div.full {
+	display: flex;
+	justify-content: space-between;
+}
+#contact div.right form div.full input[type="checkbox"] {
+	margin-right: 10px;
+	width: 35px;
+	height: 20px;
+	position: relative;
+	top: 5px;
+}
+#contact div.right form div.full p {
+	color: #868686;
+	font-size: 14px;
+	font-weight: 600;
+	margin-bottom: 24px;
+}
+#contact div.right form div.full p a {
+	color: #868686;
+	font-size: 14px;
+	font-weight: 600;
+	text-decoration: underline;
+}
+#contact div.right form div.full input[type="submit"] {
+	color: #fff;
+	font-size: 14px;
+	font-weight: 700;
+	background: #0054fb;
+	border: 1px solid #0054fb;
+	border-radius: 6px;
+	width: 430px;
+	padding: 15px;
+}
+footer {
+	padding: 60px 40px;
+}
+footer section.wrapper {
+
+}
+footer section.top {
+	display: flex;
+	justify-content: space-between;
+}
+footer section.top div.large.item {
+	width: 35%;
+	margin-right: 100px;
+}
+footer section.top div.large.item h2 {
+	font-size: 24px;
+	font-weight: 500;
+	width: 245px;
+	margin-bottom: 40px;
+}
+footer section.top div.large.item div.social {
+}
+footer section.top div.large.item div.social ul {
+	display: flex;
+	justify-content: flex-start;
+}
+footer section.top div.large.item div.social ul li {
+	margin-right: 12px;
+	padding: 8px;
+	border: 1px solid #F0F0F0;
+	border-radius: 35%;
+	background: #F0F0F0;
+}
+footer section.top div.large.item div.social ul li img {
+	display: block;
+	filter: contrast(10%);
+	height: 13px;
+}
+footer section.top div.item  {
+	width: 25%;
+	display: inline-block;
+}
+footer section.top div.item.u {
+	width: 40%;
+	display: inline-block;
+}
+footer section.top div.item:last-child {
+	margin-right: 0;
+}
+footer section.top div.item h5 {
+	font-size: 16px;
+	font-weight: 700;
+	margin-bottom: 12px;
+}
+footer section.top div.item ul {
+}
+footer section.top div.item ul li {
+
+}
+footer section.top div.item ul li.l {
+	margin-bottom: 12px;
+}
+footer section.top div.item ul li a {
+	font-size: 18px;
+	font-weight: 600;
+	line-height: 1.7em;
+}
+footer section.top div.item ul li a img {
+	margin-right: 8px;
+}
+footer section.top div.item ul li a span {
+	font-size: 18px;
+	font-weight: 600;
+	line-height: 1.7em;	
+}
+footer section.bottom {
+	margin-top: 10px;
+}
+footer section.bottom div.title {
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	margin-bottom: 16px;
+}
+footer section.bottom div.title img {
+	height: 18px;
+	margin-right: 10px;
+}
+footer section.bottom div.title span {
+	font-size: 16px;
+	font-weight: 700;
+}
+footer section.bottom div.bottom {
+
+}
+footer section.bottom div.bottom ul {
+	display: flex;
+	justify-content: flex-start;
+}
+footer section.bottom div.bottom ul li {
+	margin-right: 15px;
+}
+footer section.bottom div.bottom ul li a {
+	font-size: 16px;
+	font-weight: 500;
+}
+@media all and (max-width: 1280px) {
+
+	#feature section.content hr.line.l {
+		position: relative;
+		left: -140px;
+		top: 385px;
+	}
+	#feature section.content hr.line.r {
+		position: relative;
+		left: 140px;
+		top: 385px;
+	}
+}
+@media all and (max-width: 980px) {
+	header nav.middle ul {
+		display: none;
+	}
+	#spotlight {
+ 	   	background: none;
+ 	}
+ 	#spotlight section.content {
+ 		width: 100%;
+ 	}
+ 	#spotlight section.content h1 {
+ 		width: 100%;
+ 		font-size: 56px;
+ 	}
+ 	#spotlight section.content p {
+ 		width: 70%;
+ 	}
+ 	#creatos ul {
+ 		display: flex;
+ 		justify-content: space-between;
+ 		align-items: center;
+ 		flex-wrap: wrap;
+ 	}
+ 	#content section.feature section.wrapper {
+	    display: flex;
+	    justify-content: space-between;
+	   	flex-wrap: wrap;
+	}
+	#content section.feature div.left {
+	    width: 100%;
+	    margin-right: 0px;
+	}
+	#content section.feature div.left img {
+		width: 80%;
+	}
+	#content section.feature div.right {
+	    width: 100%;
+	}
+	#reviews {
+    padding: 20px 40px;
+}
+	#reviews section.top {
+		width: 80%;
+	}
+	#reviews section.top h3 {
+		width: 70%;
+	}
+	#reviews section.bottom ul {
+	    display: flex;
+	    justify-content: space-between;
+	    flex-wrap: wrap;
+	}
+	#reviews section.bottom ul li {
+	    width: 50%;
+	    margin-right: 10px;
+	}
+	#reviews section.bottom ul li div.top span.play img.icon {
+		position: relative;
+		top: -250px;
+		left: 250px;
+	}
+	#about ul {
+		display: flex;
+		justify-content: space-between;
+		flex-wrap: wrap;
+	}
+	#about ul li {
+		width: 100%;
+	}
+	#feature {
+		padding: 60px;
+	}
+	#feature section.top {
+	    width: 80%;
+	    margin: 0 auto;
+	}
+	#feature section.top h3 {
+		width: 100%;
+	}
+	#feature section.content {
+	    padding: 40px;
+	    margin-bottom: 40px;
+	}
+	#feature section.content ul li {
+	    width: 30%;
+	    margin-right: 30px;
+	    margin-bottom: 60px;
+	}
+	#feature section.content hr.line.l {
+		display: none;
+	}
+	#feature section.content hr.line.r {
+	    position: relative;
+	    left: -20px;
+	    top: 235px;
+	    width: 600px;
+	}
+}
